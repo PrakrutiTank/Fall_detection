@@ -21,10 +21,6 @@ An AI-based fall detection project exploring two deep learning approaches: a cus
 - Performed object detection and model validation.
 - Exported the trained model to ONNX format.
 
-## Dataset
-
-[UR Fall Detection Dataset – Roboflow](https://universe.roboflow.com/ufddfdd/ur-fall-detection-dataset)
-
 ## Project Structure
 
 ```text
